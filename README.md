@@ -9,9 +9,8 @@
 I'm a JavaScript developer with hands-on experience building real-world applications using modern ES2020+ syntax, async patterns, and object-oriented design. This repository showcases my fluency in the language fundamentals that matter most on the job.
 
 **Open to:** Frontend, Fullstack, and Node.js roles  
-**Contact:** [your.email@example.com](mailto:your.email@example.com)  
-**Portfolio:** [yourportfolio.com](https://yourportfolio.com)  
-**LinkedIn:** [linkedin.com/in/yourhandle](https://linkedin.com/in/yourhandle)
+**Contact:** [your.email@example.com](mailto:your.tathyadave02811@gmail.com)   
+**LinkedIn:** [linkedin.com/in/yourhandle](https://www.linkedin.com/in/tathyadave/)
 
 ---
 
